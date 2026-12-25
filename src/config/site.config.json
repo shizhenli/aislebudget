@@ -1,0 +1,36 @@
+{
+  "slug": "aislebudget",
+  "siteId": "G15-aislebudget",
+  "brandName": "AisleBudget",
+  "tagline": "Wedding Budget, Guest List & Day-Of Timeline Kit",
+  "niche": "couples planning their wedding budget, guests and timeline",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/aislebudget",
+  "ga4MeasurementId": "",
+  "productName": "Wedding Budget, Guest & Timeline Kit",
+  "productShortName": "Wedding Budget Kit",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_5Hm45QSpOpLTlWp3rtn7Sw",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "editorial-warm",
+  "heroImage": "/images/aislebudget-hero.jpg",
+  "guideSlugs": [
+    "wedding-budget-percentages-guide",
+    "wedding-seating-bar-timeline-plan"
+  ],
+  "tools": [
+    "/tools/wedding-budget-splitter/",
+    "/tools/guest-headcount-estimator/",
+    "/tools/seating-bar-calculator/",
+    "/tools/day-of-timeline-builder/"
+  ],
+  "theme": {
+    "bg": "#FCF9F7",
+    "surface": "#FFFFFF",
+    "ink": "#2D2322",
+    "accent": "#9F1239",
+    "accent_soft": "#FFE4E6",
+    "secondary": "#A16207"
+  }
+}

@@ -1,0 +1,2002 @@
+{
+  "slug": "aislebudget",
+  "siteId": "G15-aislebudget",
+  "brandName": "AisleBudget",
+  "designVariant": "editorial-warm",
+  "tagline": "Wedding Budget, Guest List & Day-Of Timeline Kit",
+  "siteUrl": "https://aislebudget.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_5Hm45QSpOpLTlWp3rtn7Sw",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Wedding Budget, Guest & Timeline Kit",
+  "productShortName": "Wedding Budget Kit",
+  "serviceOnly": false,
+  "niche": "couples planning their wedding budget, guests and timeline",
+  "hero": {
+    "eyebrow": "Wedding budget, guest list and day-of timeline",
+    "titleHtml": "Know what the wedding costs per guest — <em>before the deposits go out.</em>",
+    "lead": "AisleBudget turns the total budget, guest count, meal choices, bar plan and ceremony time into one clear system. Use the free calculators to check the numbers, then keep the budget, guest list, seating and day-of timeline in one offline kit.",
+    "primaryCta": "Try the free budget splitter",
+    "secondaryCta": "Get the $19 wedding kit",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for real vendor quotes",
+      "Workbook works offline"
+    ],
+    "chip": "For couples planning the wedding numbers",
+    "badgeLabel": "Sample wedding",
+    "badgeValue": "$28,000",
+    "badgeNote": "110 guests · 30% catering · 12% reserve",
+    "heroAlt": "Wedding budget worksheet, guest list, table plan and day-of timeline on a table"
+  },
+  "seo": {
+    "homeTitle": "Wedding Budget, Guest Count & Timeline Calculators | AisleBudget",
+    "homeDescription": "Free wedding calculators: split the budget by category, estimate RSVP headcount and catering cost, plan reception tables and bar quantities, and build a reverse day-of timeline — plus a $19 offline wedding kit.",
+    "proKitTitle": "AisleBudget Wedding Budget, Guest & Timeline Kit — $19 Offline Workbook",
+    "proKitDescription": "Plan the wedding numbers in one offline workbook: category budget split, guest list and RSVP headcount, reception seating and bar quantities, and a reverse day-of timeline. One-time $19.",
+    "guidesTitle": "Wedding Budget, Guest Count & Timeline Guides | AisleBudget",
+    "guidesDescription": "Practical guides for couples: set wedding budget percentages, estimate guest count and per-plate catering cost, plan reception tables and bar quantities, and build a realistic day-of timeline."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to plan the wedding numbers",
+    "title": "From “the venue is booked, we will figure out the rest” to a budget that holds.",
+    "lead": "Wedding costs arrive as deposits, quotes and guest count changes, each in a different message. AisleBudget puts the budget split, guest headcount, reception plan and timeline in one place so a change in one number updates the decision in front of you.",
+    "beforeTag": "Before AisleBudget",
+    "beforeTitle": "Quotes in the inbox, numbers in three notebooks.",
+    "beforeLead": "The venue deposit is paid, catering is quoted per head, the guest list keeps changing and nobody is sure whether the bar budget includes ice, mixers or the extra hour. By the final invoice, the budget has been rebuilt twice.",
+    "beforeItems": [
+      "Budget categories set as round guesses instead of percentages of the real total.",
+      "Guest count tracked on a phone list that never matches the catering quote.",
+      "Two never ordered because tables and seats were planned separately from the guest list.",
+      "Day-of timeline built forward from the ceremony, so photos and dinner run late."
+    ],
+    "afterTag": "With AisleBudget",
+    "afterTitle": "One budget, one guest count, one timeline.",
+    "afterLead": "You split the budget into categories, estimate meals from the real RSVP list, plan tables and bar quantities from the same headcount and build the day backwards from the ceremony so photos and dinner fit.",
+    "afterItems": [
+      "A category budget with a visible reserve and remaining amount for every line.",
+      "A guest and meal count that includes plus-ones, vendor meals and no-show allowance.",
+      "A table and bar plan that matches the actual guest count and drink mix.",
+      "A reverse day-of timeline with photo start, dinner, speeches and send-off times."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Wedding Budget, Guest & Timeline Workbook",
+        "description": "Four linked worksheets: Budget Split, Guest List, Seating & Bar and Day-Of Timeline.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "PDF",
+        "title": "Budget & Vendor Deposit Planner",
+        "description": "Printable category budget, deposit tracker and final payment schedule with a reserve line.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Guest, Seating & Timeline Sheets",
+        "description": "Guest list and meal count pages, table plan sheet and a reverse day-of timeline for the vendor folder.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "CSV",
+        "title": "Vendor & Guest Starter",
+        "description": "Editable rows for vendor, category, budget, deposit, guest group, meal choice and table.",
+        "file": ".csv"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the wedding workbook before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the Wedding Budget, Guest & Timeline Kit — built for real deposits, changing guest counts and a ceremony start time that does not move.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One set of numbers for the whole wedding.",
+    "sideLead": "Set the category budget, track the guest list, plan tables and bar quantities from the same headcount, then build the day-of timeline backwards from the ceremony.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a printable budget and deposit planner, guest and seating sheets and an editable vendor and guest starter CSV.",
+    "imageAlt": "Illustrated preview of the AisleBudget wedding budget, guest list, seating and timeline workbook tabs",
+    "tabs": [
+      {
+        "key": "budget",
+        "label": "Budget Split",
+        "sheetTitle": "Budget_Split.xlsx · $28,000 wedding · 110 guests",
+        "columns": [
+          "Category",
+          "Percent",
+          "Budget",
+          "Booked",
+          "Remaining"
+        ],
+        "numericCols": [
+          1,
+          2,
+          4
+        ],
+        "rows": [
+          [
+            "Venue",
+            "28%",
+            "$7,840",
+            "$7,000",
+            "$840"
+          ],
+          [
+            "Catering",
+            "30%",
+            "$8,400",
+            "$5,000",
+            "$3,400"
+          ],
+          [
+            "Photo & video",
+            "10%",
+            "$2,800",
+            "$2,800",
+            "$0"
+          ],
+          [
+            "Flowers & decor",
+            "8%",
+            "$2,240",
+            "$1,200",
+            "$1,040"
+          ]
+        ],
+        "highlight": [
+          "Shown lines",
+          "76%",
+          "$21,280",
+          "$16,000",
+          "$5,280"
+        ],
+        "footer": "The remaining 12% covers attire, music, stationery and the reserve; every booked amount is subtracted from its category.",
+        "pill": "$5,280 left in shown lines"
+      },
+      {
+        "key": "guests",
+        "label": "Guest List",
+        "sheetTitle": "Guest_List.xlsx · RSVP and meal choices",
+        "columns": [
+          "Guest",
+          "Group",
+          "RSVP",
+          "Meal",
+          "Table"
+        ],
+        "numericCols": [],
+        "rows": [
+          [
+            "Aunt Rosa",
+            "Family",
+            "Yes",
+            "Chicken",
+            "T3"
+          ],
+          [
+            "Sam & Priya",
+            "Friends",
+            "Yes",
+            "Vegetarian / Beef",
+            "T5"
+          ],
+          [
+            "Mr. Chen",
+            "Work",
+            "No",
+            "—",
+            "—"
+          ],
+          [
+            "Dana + guest",
+            "Wedding party",
+            "Pending",
+            "Chicken",
+            "T1"
+          ]
+        ],
+        "highlight": [
+          "Guest list",
+          "140 invited",
+          "104 expected",
+          "110 meals",
+          "Meal count ready"
+        ],
+        "footer": "Expected guests include plus-ones and the no-show allowance; meal count adds vendor meals for the catering quote.",
+        "pill": "110 meals to cater"
+      },
+      {
+        "key": "seating",
+        "label": "Seating & Bar",
+        "sheetTitle": "Seating_Bar.xlsx · 110 guests · 8 seats per table",
+        "columns": [
+          "Table",
+          "Seats",
+          "Drinks",
+          "Ice (lb)",
+          "Status"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Table 1",
+            "8",
+            "27",
+            "20",
+            "Filled"
+          ],
+          [
+            "Table 2",
+            "8",
+            "27",
+            "20",
+            "Filled"
+          ],
+          [
+            "Table 3",
+            "8",
+            "27",
+            "20",
+            "1 seat open"
+          ],
+          [
+            "Table 4",
+            "8",
+            "27",
+            "20",
+            "1 seat open"
+          ]
+        ],
+        "highlight": [
+          "16 tables planned",
+          "110 guests",
+          "371 drinks",
+          "279 lb ice",
+          "2 spare tables"
+        ],
+        "footer": "Tables include a 10% buffer; bar quantities use drinking guests, drinks per guest and the beer, wine and cocktail mix.",
+        "pill": "16 tables · 371 drinks"
+      },
+      {
+        "key": "timeline",
+        "label": "Day-Of Timeline",
+        "sheetTitle": "Day_Of_Timeline.xlsx · Ceremony 4:30 PM",
+        "columns": [
+          "Time",
+          "Moment",
+          "Duration",
+          "Owner",
+          "Buffer"
+        ],
+        "numericCols": [
+          2
+        ],
+        "rows": [
+          [
+            "2:55 PM",
+            "Photos begin",
+            "75 min",
+            "Photo lead",
+            "20 min"
+          ],
+          [
+            "4:30 PM",
+            "Ceremony",
+            "30 min",
+            "Officiant",
+            "5 min"
+          ],
+          [
+            "6:00 PM",
+            "Dinner service",
+            "75 min",
+            "Caterer",
+            "10 min"
+          ],
+          [
+            "8:20 PM",
+            "Send-off",
+            "15 min",
+            "Planner",
+            "10 min"
+          ]
+        ],
+        "highlight": [
+          "Ceremony 4:30",
+          "Photos 2:55",
+          "Dinner 6:00",
+          "Send-off 8:20",
+          "5.4 h covered"
+        ],
+        "footer": "The timeline is built backwards from the ceremony so photo start, dinner and send-off fit the day.",
+        "pill": "5.4 h photo-to-send-off"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Will this work if our guest count keeps changing?",
+      "a": "Yes. The guest list and meal count are separate from the budget split, so you can update RSVPs, plus-ones, vendor meals and kids meals as replies arrive. The catering estimate and seating plan update from the same headcount instead of being rebuilt in another tab."
+    },
+    {
+      "q": "Is AisleBudget a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-guest charges or renewals. The free calculators stay free, and the workbook and printable sheets are yours to keep and reuse for planning."
+    },
+    {
+      "q": "Do I need Excel or special wedding software?",
+      "a": "No. The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The printable planner pages are PDFs, and the starter list is plain .csv. No macros, add-ins or subscriptions are required."
+    },
+    {
+      "q": "What does the day-of timeline calculator actually do?",
+      "a": "It starts from the ceremony time and works backward to the photo start and forward through cocktail hour, dinner, speeches, cake and first dance to the send-off. Changing the ceremony time or any duration recalculates every later time."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If something does not open or you are unsure how to set your guest count or meal choices, email support and we will help you get the kit running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A calmer wedding budget.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding the budget for every guest count change, the kit is $19 once — and it is yours to keep.",
+    "cardEyebrow": "AisleBudget Wedding Budget, Guest & Timeline Kit",
+    "cardTitle": "Budget, guests, tables, bar and timeline in one offline workbook.",
+    "cardLead": "A complete planning kit for couples: category budget split, guest and meal count, reception tables and bar quantities, and a reverse day-of timeline.",
+    "note": "No subscription. No per-guest fees. Works offline.",
+    "features": [
+      "4-tab Wedding Budget, Guest & Timeline Workbook (.xlsx)",
+      "Budget & vendor deposit planner (PDF) with reserve line",
+      "Guest, seating and reverse day-of timeline sheets (PDF)",
+      "Vendor & guest starter list (.csv) with editable categories and meals",
+      "Per-head catering estimate with service fee and tax",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Wedding Kit — $19",
+    "guarantee": "14-day money-back guarantee. If the kit does not fit your planning, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Wedding Budget, Guest & Timeline Kit",
+    "heroEyebrow": "AisleBudget Wedding Planning Kit",
+    "heroTitle": "Plan the wedding numbers before the next deposit.",
+    "heroLead": "Stop rebuilding the budget when the guest count changes. Get one offline workbook that keeps the category split, guest list, meal count, table plan, bar quantities and day-of timeline in sync.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-guest charges. 14-day money-back guarantee.",
+    "cta": "Get the Wedding Kit — $19",
+    "previewBtn": "Preview the workbook",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a category budget, guest list, seating and bar plan and a reverse day-of timeline.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from total budget to a timed wedding day.",
+    "stepsLead": "Set the category split once, update the guest count as RSVPs arrive and build the timeline from the ceremony time so every vendor works from the same sheet.",
+    "steps": [
+      {
+        "title": "Split the budget and log deposits",
+        "description": "Enter the total budget and category percentages, then record each deposit and payment against the category. The remaining amount per line stays visible."
+      },
+      {
+        "title": "Track RSVPs, meals and tables",
+        "description": "Update the guest list with plus-ones, meal choices, kids and vendor meals. The meal count, catering estimate and table plan use the same headcount."
+      },
+      {
+        "title": "Build the day-of timeline backwards",
+        "description": "Choose the ceremony time and durations for photos, cocktails, dinner, speeches, cake and first dance. The calculator returns photo start, dinner and send-off times."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 wedding kit.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the workbook on a laptop, print the planner pages for vendor meetings and reuse the sheets as plans change.",
+    "compareEyebrow": "Free tools vs Pro Kit",
+    "compareTitle": "Free calculators answer one question. The kit holds the whole plan.",
+    "compareLead": "The free web calculators stay free. The kit is for couples who want one place to keep the budget, guest count, tables, bar plan and timeline consistent from deposit to send-off.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Kit · $19"
+    ],
+    "compareRows": [
+      [
+        "Budget split",
+        "Split one total budget by category",
+        "Budget Split tab with category percentages, booked and remaining"
+      ],
+      [
+        "Guest count",
+        "Estimate one RSVP and catering scenario",
+        "Guest List tab with RSVP, meal choice, table and group"
+      ],
+      [
+        "Catering estimate",
+        "Calculate one per-head catering scenario",
+        "Guest List and Budget Split tabs linked by meal count"
+      ],
+      [
+        "Seating and bar",
+        "Plan one table and bar scenario",
+        "Seating & Bar tab with tables, seats, drinks and ice"
+      ],
+      [
+        "Day-of timeline",
+        "Build one reverse timeline",
+        "Day-Of Timeline tab with photo start, dinner, speeches and send-off"
+      ],
+      [
+        "Deposit tracking",
+        "Not included",
+        "Budget Split tab with booked amount and remaining per category"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Kit questions",
+    "faqTitle": "A few things couples ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the workbook?",
+        "a": "The workbook is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The printable planner pages are PDFs, and the starter list is a plain .csv. No macros or add-ins are required."
+      },
+      {
+        "q": "Can I use the kit for a wedding with a smaller guest list?",
+        "a": "Yes. Enter your own guest count and table size. The formulas use the numbers you provide, so a 60-guest wedding and a 200-guest wedding both work from the same sheets."
+      },
+      {
+        "q": "Does the budget include a reserve for surprises?",
+        "a": "The category percentages do not have to add up to 100%. Whatever remains becomes the reserve line in the Budget Split tab, so a 5–15% cushion stays visible instead of being absorbed silently."
+      },
+      {
+        "q": "Can I share the workbook with my partner or planner?",
+        "a": "You can share it with your partner or planner for your own wedding planning. The purchase includes a license for personal use; please do not resell or redistribute the template files themselves."
+      },
+      {
+        "q": "How is the kit delivered?",
+        "a": "Files are delivered as an instant digital download after checkout. If something does not open or you need help setting up your guest count or timeline, email support and we will help you get the kit running."
+      }
+    ],
+    "buyTitle": "Get the AisleBudget Wedding Budget, Guest & Timeline Kit",
+    "buyLead": "Everything you need to keep the budget, guest count, reception plan and day-of timeline in one place — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab budget, guest list, seating and bar and timeline workbook (.xlsx)",
+      "Printable budget, guest and timeline planner pages (PDFs)",
+      "Vendor & guest starter (.csv) plus a deposit and reserve tracker",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "wedding-budget-splitter",
+      "name": "Wedding Budget Category Split Calculator",
+      "navLabel": "Budget Split Calculator",
+      "navHint": "Percentages, per guest and reserve",
+      "cardTitle": "Wedding Budget Category Split Calculator",
+      "cardDescription": "Split the total wedding budget into venue, catering, photo, flowers, attire and music, and see the reserve and per-guest cost.",
+      "cardCta": "Split the budget",
+      "icon": "gauge",
+      "seoTitle": "Wedding Budget Category Split Calculator (Free) | AisleBudget",
+      "seoDescription": "Free wedding budget calculator: enter total budget, guest count and category percentages to see venue, catering, photo, flower, attire and music budgets plus reserve and cost per guest.",
+      "eyebrow": "Free wedding budget tool",
+      "heroTitle": "Wedding Budget Category Split Calculator",
+      "heroLead": "See what each category can spend, what is left as reserve and what the venue and catering cost per guest.",
+      "metaPills": [
+        "No sign-up",
+        "Percentages + reserve",
+        "Works on mobile"
+      ],
+      "intro": "A wedding budget is easy to state as a total and hard to divide into categories that survive real quotes. This calculator starts from the total and guest count, allocates venue, catering, photo, flowers, attire and music by percentage and leaves whatever remains as a reserve. It also shows the venue and catering cost per guest, which is the number caterers and venues ask for first.",
+      "formulaTitle": "How the wedding budget split is calculated",
+      "formulaLead": "Each category takes its percentage of the total budget. Anything not allocated stays as a reserve, so the percentages do not have to add up to 100%.",
+      "formulas": [
+        {
+          "label": "Category budget",
+          "code": "Total budget × Category % ÷ 100",
+          "note": "Use real quotes for venue and catering before locking the percentages."
+        },
+        {
+          "label": "Reserve",
+          "code": "Max(0, Total budget − Sum of category budgets)",
+          "note": "A 5–15% reserve is sensible for guest count changes and final invoices."
+        },
+        {
+          "label": "Venue and catering per guest",
+          "code": "(Venue budget + Catering budget) ÷ Guests",
+          "note": "Useful for comparing venues that quote per head with venues that quote a flat fee."
+        },
+        {
+          "label": "Allocated share",
+          "code": "Sum of category percentages",
+          "note": "If this exceeds 100%, at least one category needs to shrink."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Venue",
+            "$28,000 × 28%",
+            "$7,840"
+          ],
+          [
+            "Catering",
+            "$28,000 × 30%",
+            "$8,400"
+          ],
+          [
+            "Photo & video",
+            "$28,000 × 10%",
+            "$2,800"
+          ],
+          [
+            "Flowers & decor",
+            "$28,000 × 8%",
+            "$2,240"
+          ],
+          [
+            "Attire & beauty",
+            "$28,000 × 7%",
+            "$1,960"
+          ],
+          [
+            "Music",
+            "$28,000 × 5%",
+            "$1,400"
+          ],
+          [
+            "Reserve",
+            "$28,000 − $24,640",
+            "$3,360"
+          ],
+          [
+            "Venue and catering per guest",
+            "($7,840 + $8,400) ÷ 110",
+            "$147.64"
+          ]
+        ]
+      },
+      "howToTitle": "How to split a wedding budget without guessing",
+      "steps": [
+        "Start with the total you can spend including any family contributions, not the round number you first announced.",
+        "Get venue and catering quotes early. Those two lines usually take 50–60% of the budget and are the hardest to change later.",
+        "Set percentages for the remaining categories and leave a reserve of at least 5–10% for guest count changes, service charges and final invoices.",
+        "Check the venue and catering cost per guest against the quotes. If the per-guest number is higher than the quote, one of the inputs is off.",
+        "Review the reserve after every deposit. A reserve that reaches zero before final payments is a warning, not a success."
+      ],
+      "notes": [
+        {
+          "heading": "The reserve is a category, not a leftover",
+          "body": "Couples often allocate 100% of the budget and then discover service charges, tax, delivery fees and a guest count that grew by ten. A 10% reserve on a $28,000 wedding is $2,800, which covers a meaningful surprise or two. Treat the reserve as a real line that only gets spent at the end, after the final guest count and the last vendor invoice."
+        },
+        {
+          "heading": "Per-guest cost is the comparison number",
+          "body": "Venues quote differently: some charge a flat room fee, some charge per head for food and drink and some bundle both. Adding venue and catering together and dividing by the guest count gives one number you can compare across options. It also makes the cost of adding ten guests visible before you send the next invitation."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What percentage of a wedding budget goes to venue and catering?",
+          "a": "Many weddings put about 50–60% of the total into venue and catering together. The exact share depends on the venue, the meal style and the guest count. Quotes from two or three venues will show where your local market lands."
+        },
+        {
+          "q": "How much reserve should a wedding budget keep?",
+          "a": "A 5–15% reserve is a practical range. A larger wedding, a destination venue or a guest list that is still growing calls for the higher end. The reserve covers service charges, tax surprises, final guest count changes and small extras."
+        },
+        {
+          "q": "Should I use percentages or fixed quotes?",
+          "a": "Use fixed quotes for venue and catering as soon as you have them, and use percentages for categories that are still being compared. The calculator lets you translate the percentages into budget amounts and check them against real quotes."
+        }
+      ],
+      "calc": {
+        "title": "Wedding Budget Category Split Calculator",
+        "subtitle": "Total budget and category percentages to budgets, reserve and per-guest cost.",
+        "kicker": "Budget split",
+        "note": "Get venue and catering quotes early. Any percentage not allocated stays as a reserve.",
+        "presets": [
+          {
+            "key": "classic-28000",
+            "label": "$28,000 · 110 guests",
+            "values": {
+              "totalBudget": 28000,
+              "guests": 110,
+              "venuePct": 28,
+              "cateringPct": 30,
+              "photoPct": 10,
+              "flowersPct": 8,
+              "attirePct": 7,
+              "musicPct": 5
+            }
+          },
+          {
+            "key": "garden-18000",
+            "label": "$18,000 · 75 guests",
+            "values": {
+              "totalBudget": 18000,
+              "guests": 75,
+              "venuePct": 24,
+              "cateringPct": 32,
+              "photoPct": 9,
+              "flowersPct": 12,
+              "attirePct": 6,
+              "musicPct": 4
+            }
+          },
+          {
+            "key": "city-45000",
+            "label": "$45,000 · 140 guests",
+            "values": {
+              "totalBudget": 45000,
+              "guests": 140,
+              "venuePct": 32,
+              "cateringPct": 34,
+              "photoPct": 8,
+              "flowersPct": 7,
+              "attirePct": 6,
+              "musicPct": 4
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "totalBudget",
+            "label": "Total wedding budget",
+            "type": "number",
+            "default": 28000,
+            "min": 1000,
+            "step": 500,
+            "prefix": "$"
+          },
+          {
+            "key": "guests",
+            "label": "Guests",
+            "type": "number",
+            "default": 110,
+            "min": 1,
+            "max": 1000,
+            "step": 1
+          },
+          {
+            "key": "venuePct",
+            "label": "Venue %",
+            "type": "range",
+            "default": 28,
+            "min": 5,
+            "max": 50,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "cateringPct",
+            "label": "Catering %",
+            "type": "range",
+            "default": 30,
+            "min": 10,
+            "max": 55,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "photoPct",
+            "label": "Photo & video %",
+            "type": "range",
+            "default": 10,
+            "min": 2,
+            "max": 25,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "flowersPct",
+            "label": "Flowers & decor %",
+            "type": "range",
+            "default": 8,
+            "min": 0,
+            "max": 25,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "attirePct",
+            "label": "Attire & beauty %",
+            "type": "range",
+            "default": 7,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "musicPct",
+            "label": "Music %",
+            "type": "range",
+            "default": 5,
+            "min": 0,
+            "max": 20,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var total=Math.max(0,Number(v.totalBudget));var guests=Math.max(1,Number(v.guests));var venuePct=Math.max(0,Number(v.venuePct));var cateringPct=Math.max(0,Number(v.cateringPct));var photoPct=Math.max(0,Number(v.photoPct));var flowersPct=Math.max(0,Number(v.flowersPct));var attirePct=Math.max(0,Number(v.attirePct));var musicPct=Math.max(0,Number(v.musicPct));var allocatedPct=venuePct+cateringPct+photoPct+flowersPct+attirePct+musicPct;var remainingPct=100-allocatedPct;var venueBudget=total*venuePct/100;var cateringBudget=total*cateringPct/100;var photoBudget=total*photoPct/100;var flowersBudget=total*flowersPct/100;var attireBudget=total*attirePct/100;var musicBudget=total*musicPct/100;var otherBudget=total*Math.max(0,remainingPct)/100;var perGuest=guests>0?(venueBudget+cateringBudget)/guests:0;return {venueBudget:venueBudget,cateringBudget:cateringBudget,perGuest:perGuest,otherBudget:otherBudget,photoBudget:photoBudget,flowersBudget:flowersBudget,attireBudget:attireBudget,musicBudget:musicBudget,allocatedPct:allocatedPct,remainingPct:remainingPct};",
+        "results": [
+          {
+            "key": "venueBudget",
+            "label": "Venue budget",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Venue and room costs"
+          },
+          {
+            "key": "cateringBudget",
+            "label": "Catering budget",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Food, service and bar if included"
+          },
+          {
+            "key": "perGuest",
+            "label": "Venue + catering per guest",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Useful for comparing venue quotes"
+          },
+          {
+            "key": "otherBudget",
+            "label": "Reserve and unallocated",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Total minus allocated categories"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "photoBudget",
+            "label": "Photo & video budget",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "flowersBudget",
+            "label": "Flowers & decor budget",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "attireBudget",
+            "label": "Attire & beauty budget",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "musicBudget",
+            "label": "Music budget",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "allocatedPct",
+            "label": "Allocated share",
+            "format": "percent",
+            "digits": 0
+          },
+          {
+            "key": "remainingPct",
+            "label": "Reserve share",
+            "format": "percent",
+            "digits": 0
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.allocatedPct > 100",
+            "level": "warn",
+            "text": "Allocated categories exceed 100% of the budget. Reduce at least one category or raise the total before paying more deposits."
+          },
+          {
+            "when": "v.cateringPct < 25",
+            "level": "info",
+            "text": "Catering below 25% is low for most sit-down weddings. Check whether service fees, tax and venue food rules are included in the quote."
+          },
+          {
+            "when": "m.remainingPct < 5",
+            "level": "warn",
+            "text": "The reserve is below 5%. Guest count changes and final invoices usually need a small cushion."
+          },
+          {
+            "when": "m.perGuest > 0",
+            "level": "ok",
+            "text": "Compare the per-guest figure with real venue and catering quotes, not with a friend's wedding from another city."
+          }
+        ],
+        "copy": {
+          "title": "AISLEBUDGET — WEDDING BUDGET SPLIT",
+          "lines": [
+            "Total budget: {totalBudget} · guests: {guests} · allocated: {allocatedPct} · reserve: {remainingPct}",
+            "Venue: {venueBudget} · catering: {cateringBudget} · venue + catering per guest: {perGuest}",
+            "Photo: {photoBudget} · flowers: {flowersBudget} · attire: {attireBudget} · music: {musicBudget}",
+            "Reserve and unallocated: {otherBudget}"
+          ],
+          "footer": "Update booked amounts and quotes as they arrive. Keep the reserve visible until the final vendor invoice is paid."
+        }
+      }
+    },
+    {
+      "slug": "guest-headcount-estimator",
+      "name": "RSVP Attendance & Per-Head Catering Estimator",
+      "navLabel": "Guest Headcount Estimator",
+      "navHint": "RSVP, meals and per-head cost",
+      "cardTitle": "RSVP Attendance & Per-Head Catering Estimator",
+      "cardDescription": "Turn invited guests, RSVPs, plus-ones, no-show allowance, vendor meals and kids meals into expected attendance and a catering total.",
+      "cardCta": "Estimate headcount",
+      "icon": "users",
+      "seoTitle": "RSVP Attendance & Per-Head Catering Estimator (Free) | AisleBudget",
+      "seoDescription": "Free wedding guest count and catering calculator: enter invited guests, RSVPs, plus-ones, no-show allowance, vendor meals, kids meals and meal costs to see expected guests and total catering.",
+      "eyebrow": "Free guest count tool",
+      "heroTitle": "RSVP Attendance & Per-Head Catering Estimator",
+      "heroLead": "Get a realistic guest and meal count before the caterer asks for a final number.",
+      "metaPills": [
+        "No sign-up",
+        "RSVP + vendor meals",
+        "Works on mobile"
+      ],
+      "intro": "The catering number on the contract is meals, not invitations. This estimator starts with invited guests and RSVPs, adds plus-ones, removes a no-show allowance, adds vendor meals and kids meals, then applies your adult and kids meal costs, service fee and tax. The result is a realistic attendance and catering total you can compare with the quote.",
+      "formulaTitle": "How the guest count and catering cost are calculated",
+      "formulaLead": "Adult guests come from RSVPs plus plus-ones minus a no-show allowance. Vendor meals and kids meals are added to the meal count, then food cost, service fee and tax are applied.",
+      "formulas": [
+        {
+          "label": "Expected adult guests",
+          "code": "Max(0, RSVP yes + Plus-ones − Likely no-shows)",
+          "note": "A no-show allowance of 3–8% of RSVPs is common for a seated dinner."
+        },
+        {
+          "label": "Total meals",
+          "code": "Expected adult guests + Vendor meals + Kids meals",
+          "note": "Vendors and children still need a plate even when they are not on the guest list."
+        },
+        {
+          "label": "Food cost",
+          "code": "(Expected adult guests + Vendor meals) × Adult meal cost + Kids meals × Kids meal cost",
+          "note": "Use the caterer's per-person quote before service fee and tax."
+        },
+        {
+          "label": "Total catering",
+          "code": "Food cost × (1 + Service fee % ÷ 100) × (1 + Tax % ÷ 100)",
+          "note": "Service fee and tax are applied on top of food cost, matching most catering quotes."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Expected adult guests",
+            "92 RSVP + 10 plus-ones − 6 no-shows",
+            "96"
+          ],
+          [
+            "Kids meals",
+            "Children attending",
+            "8"
+          ],
+          [
+            "Vendor meals",
+            "Photographer, planner, band",
+            "6"
+          ],
+          [
+            "Total meals",
+            "96 + 6 vendor + 8 kids",
+            "110"
+          ],
+          [
+            "Food cost",
+            "102 × $68 + 8 × $32",
+            "$7,192"
+          ],
+          [
+            "Service fee",
+            "$7,192 × 18%",
+            "$1,294.56"
+          ],
+          [
+            "Tax",
+            "($7,192 + $1,294.56) × 8%",
+            "$678.92"
+          ],
+          [
+            "Total catering",
+            "$7,192 + $1,294.56 + $678.92",
+            "$9,165.49"
+          ]
+        ]
+      },
+      "howToTitle": "How to estimate wedding attendance without over-ordering",
+      "steps": [
+        "Enter invites and RSVPs, then add confirmed plus-ones. Do not add plus-ones for guests who have not replied.",
+        "Choose a no-show allowance based on how local the guest list is. Destination weddings often have fewer no-shows than local evening weddings.",
+        "Count vendor meals: photographer, planner, band, officiant and anyone else the caterer expects to feed.",
+        "Add kids meals separately. Many caterers charge a lower kids rate even when the child eats a small portion.",
+        "Enter the adult meal cost, kids meal cost, service fee and tax from the catering quote, then compare the total with the deposit schedule."
+      ],
+      "notes": [
+        {
+          "heading": "RSVPs are not attendance",
+          "body": "A yes reply is a strong signal, but a small share of guests still do not arrive. A 3–8% no-show allowance keeps the meal count from being overstated while leaving room for the guests who do come. If the venue demands a final count seven days out and replies are still arriving, use the higher end of the allowance and confirm any late additions with the caterer in writing."
+        },
+        {
+          "heading": "Vendor meals are easy to forget",
+          "body": "Photographers, planners, musicians and officiants often work through the meal service, and most caterers provide a simple staff or vendor plate. Counting them at the adult meal rate is conservative, but it prevents a last-minute charge or a hungry photographer. Ask the venue whether vendor meals are billed at full price, a reduced rate or included in the package."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many guests should I expect to actually attend?",
+          "a": "Start with RSVP yes, add confirmed plus-ones and subtract a no-show allowance of about 3–8% of RSVPs. A local seated dinner usually lands near the middle of that range; a destination wedding may have fewer no-shows once travel is booked."
+        },
+        {
+          "q": "Should vendor meals be counted in the catering total?",
+          "a": "Yes. Photographers, planners, musicians and officiants usually need a meal if they work through dinner, and venues often bill for them. Add vendor meals at the adult rate unless the caterer confirms a lower vendor rate."
+        },
+        {
+          "q": "Does the estimator include service fee and tax?",
+          "a": "Yes. Enter the service fee and tax percentages from the catering quote. The total applies both on top of food cost, which matches the way most caterers present the final invoice."
+        }
+      ],
+      "calc": {
+        "title": "RSVP Attendance & Per-Head Catering Estimator",
+        "subtitle": "Invites, RSVPs, plus-ones and meal costs to expected guests and catering total.",
+        "kicker": "Guest and meal count",
+        "note": "Count meal choices, not invitations. Vendor meals and kids meals still need a plate and a budget line.",
+        "presets": [
+          {
+            "key": "seated-140",
+            "label": "Seated dinner · 140 invited",
+            "values": {
+              "invited": 140,
+              "rsvpYes": 92,
+              "likelyNoShows": 6,
+              "plusOnes": 10,
+              "vendorMeals": 6,
+              "kidsMeals": 8,
+              "adultMealCost": 68,
+              "kidsMealCost": 32,
+              "serviceFeePct": 18,
+              "taxPct": 8
+            }
+          },
+          {
+            "key": "small-80",
+            "label": "Small wedding · 80 invited",
+            "values": {
+              "invited": 80,
+              "rsvpYes": 55,
+              "likelyNoShows": 3,
+              "plusOnes": 8,
+              "vendorMeals": 4,
+              "kidsMeals": 6,
+              "adultMealCost": 52,
+              "kidsMealCost": 24,
+              "serviceFeePct": 18,
+              "taxPct": 8
+            }
+          },
+          {
+            "key": "large-240",
+            "label": "Large wedding · 240 invited",
+            "values": {
+              "invited": 240,
+              "rsvpYes": 168,
+              "likelyNoShows": 10,
+              "plusOnes": 16,
+              "vendorMeals": 10,
+              "kidsMeals": 14,
+              "adultMealCost": 82,
+              "kidsMealCost": 38,
+              "serviceFeePct": 20,
+              "taxPct": 9
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "invited",
+            "label": "Guests invited",
+            "type": "number",
+            "default": 140,
+            "min": 1,
+            "max": 1000,
+            "step": 1
+          },
+          {
+            "key": "rsvpYes",
+            "label": "RSVP yes",
+            "type": "number",
+            "default": 92,
+            "min": 0,
+            "max": 1000,
+            "step": 1
+          },
+          {
+            "key": "likelyNoShows",
+            "label": "Likely no-shows",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "max": 200,
+            "step": 1
+          },
+          {
+            "key": "plusOnes",
+            "label": "Confirmed plus-ones",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "max": 500,
+            "step": 1
+          },
+          {
+            "key": "vendorMeals",
+            "label": "Vendor meals",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "max": 100,
+            "step": 1
+          },
+          {
+            "key": "kidsMeals",
+            "label": "Kids meals",
+            "type": "number",
+            "default": 8,
+            "min": 0,
+            "max": 200,
+            "step": 1
+          },
+          {
+            "key": "adultMealCost",
+            "label": "Adult meal cost",
+            "type": "number",
+            "default": 68,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "kidsMealCost",
+            "label": "Kids meal cost",
+            "type": "number",
+            "default": 32,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "serviceFeePct",
+            "label": "Service fee",
+            "type": "range",
+            "default": 18,
+            "min": 0,
+            "max": 30,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "taxPct",
+            "label": "Tax",
+            "type": "range",
+            "default": 8,
+            "min": 0,
+            "max": 15,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var invited=Math.max(1,Math.round(Number(v.invited)));var rsvp=Math.max(0,Math.round(Number(v.rsvpYes)));var noShows=Math.max(0,Math.round(Number(v.likelyNoShows)));var plusOnes=Math.max(0,Math.round(Number(v.plusOnes)));var vendor=Math.max(0,Math.round(Number(v.vendorMeals)));var kids=Math.max(0,Math.round(Number(v.kidsMeals)));var adultCost=Math.max(0,Number(v.adultMealCost));var kidsCost=Math.max(0,Number(v.kidsMealCost));var servicePct=Math.max(0,Number(v.serviceFeePct));var taxPct=Math.max(0,Number(v.taxPct));var adultGuests=Math.max(0,rsvp+plusOnes-noShows);var expectedGuests=adultGuests+kids;var adultMeals=adultGuests+vendor;var totalMeals=adultMeals+kids;var foodCost=adultMeals*adultCost+kids*kidsCost;var serviceFee=foodCost*servicePct/100;var tax=(foodCost+serviceFee)*taxPct/100;var totalCatering=foodCost+serviceFee+tax;var perGuest=totalMeals>0?totalCatering/totalMeals:0;var rsvpRate=invited>0?rsvp/invited*100:0;var attendanceRate=invited>0?expectedGuests/invited*100:0;return {totalCatering:totalCatering,expectedGuests:expectedGuests,perGuest:perGuest,rsvpRate:rsvpRate,adultMeals:adultMeals,kidsMeals:kids,foodCost:foodCost,serviceFee:serviceFee,tax:tax,attendanceRate:attendanceRate,adultGuests:adultGuests,totalMeals:totalMeals};",
+        "results": [
+          {
+            "key": "totalCatering",
+            "label": "Total catering cost",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Food, service fee and tax"
+          },
+          {
+            "key": "expectedGuests",
+            "label": "Expected guests",
+            "format": "integer",
+            "sub": "Adults plus kids after no-show allowance"
+          },
+          {
+            "key": "perGuest",
+            "label": "Cost per meal",
+            "format": "currency",
+            "digits": 2,
+            "sub": "Total catering ÷ total meals"
+          },
+          {
+            "key": "rsvpRate",
+            "label": "RSVP rate",
+            "format": "percent",
+            "digits": 1,
+            "sub": "RSVP yes ÷ invited"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "adultMeals",
+            "label": "Adult meals",
+            "format": "integer"
+          },
+          {
+            "key": "kidsMeals",
+            "label": "Kids meals",
+            "format": "integer"
+          },
+          {
+            "key": "foodCost",
+            "label": "Food cost",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "serviceFee",
+            "label": "Service fee",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "tax",
+            "label": "Tax",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "attendanceRate",
+            "label": "Expected attendance rate",
+            "format": "percent",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.rsvpRate > 85",
+            "level": "info",
+            "text": "A high RSVP rate may mean plus-ones and late replies are still coming. Confirm the final count with the caterer in writing."
+          },
+          {
+            "when": "v.likelyNoShows < 3",
+            "level": "warn",
+            "text": "A no-show allowance under three guests is optimistic for most weddings. Even a small buffer avoids paying for empty seats."
+          },
+          {
+            "when": "v.serviceFeePct > 22",
+            "level": "info",
+            "text": "A service fee above 22% is high. Check whether gratuity, staff and venue service charges are already included in the quote."
+          },
+          {
+            "when": "m.totalCatering > 0",
+            "level": "ok",
+            "text": "Compare the cost per meal with the venue and catering split, and keep vendor meals in the final count."
+          }
+        ],
+        "copy": {
+          "title": "AISLEBUDGET — GUEST AND MEAL COUNT",
+          "lines": [
+            "Invited: {invited} · RSVP yes: {rsvpYes} · plus-ones: {plusOnes} · no-shows: {likelyNoShows}",
+            "Expected adult guests: {adultGuests} · kids: {kidsMeals} · vendor meals: {vendorMeals} · total meals: {totalMeals}",
+            "Food cost: {foodCost} · service fee: {serviceFee} · tax: {tax}",
+            "Total catering: {totalCatering} · cost per meal: {perGuest} · RSVP rate: {rsvpRate}"
+          ],
+          "footer": "Confirm the final meal count with the caterer in writing and keep vendor meals in the total."
+        }
+      }
+    },
+    {
+      "slug": "seating-bar-calculator",
+      "name": "Reception Tables & Bar Drink Calculator",
+      "navLabel": "Seating & Bar Calculator",
+      "navHint": "Tables, drinks and ice",
+      "cardTitle": "Reception Tables & Bar Drink Calculator",
+      "cardDescription": "Plan guest tables with a buffer, drinking guests, total drinks, beer, wine, liquor bottles and ice from one headcount.",
+      "cardCta": "Plan tables and bar",
+      "icon": "glass",
+      "seoTitle": "Wedding Reception Tables & Bar Drink Calculator (Free) | AisleBudget",
+      "seoDescription": "Free wedding reception calculator: enter guests, seats per table, table buffer, drinking guests, drinks per guest and beer, wine and cocktail shares to see tables, bottles and ice.",
+      "eyebrow": "Free reception planning tool",
+      "heroTitle": "Reception Tables & Bar Drink Calculator",
+      "heroLead": "Get the table count, drink total, bottle quantities and ice weight from the same guest list.",
+      "metaPills": [
+        "No sign-up",
+        "Tables + bar",
+        "Works on mobile"
+      ],
+      "intro": "Seating and bar planning fail in opposite directions: too few tables means a crowded room, and too much bar stock means unused cases and melted ice. This calculator starts from the guest count, rounds up tables with a buffer, then estimates drinks from the share of guests who drink, the drinks per guest and the beer, wine and cocktail mix.",
+      "formulaTitle": "How tables and bar quantities are estimated",
+      "formulaLead": "Tables use a simple seats-per-table round-up with a buffer. Drinks use the drinking share, drinks per guest and the normalized beverage mix, then convert to bottles and ice.",
+      "formulas": [
+        {
+          "label": "Guest tables",
+          "code": "Ceiling(Guests ÷ Seats per table)",
+          "note": "Round up: a table with one empty seat is fine, a guest without a table is not."
+        },
+        {
+          "label": "Tables with buffer",
+          "code": "Ceiling(Guest tables × (1 + Table buffer % ÷ 100))",
+          "note": "The buffer covers late RSVPs, vendor seating and a broken table."
+        },
+        {
+          "label": "Total drinks",
+          "code": "Guests × Drinking guests % × Drinks per guest",
+          "note": "A four to five drink average is common for an evening reception with a bar."
+        },
+        {
+          "label": "Bottles",
+          "code": "Beer drinks to bottles; wine drinks ÷ 5 glasses per bottle; cocktail drinks ÷ 16 drinks per bottle",
+          "note": "Round each bottle count up and add a small spare case for the bar."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Guest tables",
+            "110 ÷ 8, rounded up",
+            "14 tables"
+          ],
+          [
+            "Tables with buffer",
+            "14 × 1.10, rounded up",
+            "16 tables"
+          ],
+          [
+            "Extra tables",
+            "16 − 14",
+            "2 tables"
+          ],
+          [
+            "Drinking guests",
+            "110 × 75%",
+            "82.5 guests"
+          ],
+          [
+            "Total drinks",
+            "82.5 × 4.5",
+            "371.3 drinks"
+          ],
+          [
+            "Beer bottles",
+            "371.3 × 45%",
+            "168 bottles"
+          ],
+          [
+            "Wine bottles",
+            "371.3 × 35% ÷ 5 glasses",
+            "26 bottles"
+          ],
+          [
+            "Liquor and ice",
+            "371.3 × 20% ÷ 16 = 5 bottles; 371.3 × 0.75 = 279 lb ice",
+            "5 bottles / 279 lb"
+          ]
+        ]
+      },
+      "howToTitle": "How to plan tables and the bar from one guest count",
+      "steps": [
+        "Enter the expected guest count from the RSVP estimator, not the invitation count.",
+        "Choose seats per table from the venue's table sizes: eight is common for a 60-inch round, ten to twelve for a long table.",
+        "Add a table buffer of 5–15% for late RSVPs, vendor seating and high chairs.",
+        "Estimate the drinking share and drinks per guest for your crowd and bar hours. A brunch reception needs far less than a four-hour evening bar.",
+        "Adjust the beer, wine and cocktail shares to your bar menu, then check the bottle counts and ice weight against the caterer's package."
+      ],
+      "notes": [
+        {
+          "heading": "One guest count, two plans",
+          "body": "The guest list drives both the table plan and the bar quantities, but the two use different allowances. Tables are planned on total guests because everyone needs a seat, including people who do not drink. Drinks are planned on the share of guests who drink and the number of bar hours. Keeping both in the same workbook stops the bar order and the seating chart from drifting apart when the final RSVPs arrive."
+        },
+        {
+          "heading": "Ice is heavier than it looks",
+          "body": "A reception with 370 drinks needs roughly 275–280 pounds of ice once drinking ice, cooling ice for bottles and ice for the bars are counted. That is a lot of bags to store, and venues rarely have room to keep them all cold. Plan the delivery in two batches or confirm that the caterer supplies ice with the bar package, then reduce the order accordingly."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many tables do I need for 110 guests?",
+          "a": "At eight seats per table, 110 guests need 14 tables before a buffer. A 10% buffer rounds that up to 16 tables, leaving two spare tables for late additions, vendor seating or high chairs."
+        },
+        {
+          "q": "How many drinks per guest should I plan for?",
+          "a": "An evening reception with a full bar often plans four to five drinks per drinking guest. Add a cocktail hour and a longer bar window if guests are staying for several hours; reduce it for a brunch or a short early-afternoon reception."
+        },
+        {
+          "q": "How much ice does a wedding bar need?",
+          "a": "A practical planning rule is about 0.75–1 pound of ice per drink once cooling ice is included. The calculator uses 0.75 pounds per drink as a starting point; for a hot outdoor event or a large cocktail list, round up and confirm the venue's freezer capacity."
+        }
+      ],
+      "calc": {
+        "title": "Reception Tables & Bar Drink Calculator",
+        "subtitle": "Guests and drink mix to tables, bottles and ice.",
+        "kicker": "Tables and bar",
+        "note": "Tables use total guests; drinks use the share of guests who drink. Round bottle counts up.",
+        "presets": [
+          {
+            "key": "reception-110",
+            "label": "Reception · 110 guests",
+            "values": {
+              "guests": 110,
+              "seatsPerTable": 8,
+              "tablesBufferPct": 10,
+              "drinkersPct": 75,
+              "drinksPerGuest": 4.5,
+              "beerPct": 45,
+              "winePct": 35,
+              "cocktailPct": 20
+            }
+          },
+          {
+            "key": "intimate-60",
+            "label": "Intimate · 60 guests",
+            "values": {
+              "guests": 60,
+              "seatsPerTable": 8,
+              "tablesBufferPct": 10,
+              "drinkersPct": 70,
+              "drinksPerGuest": 3.5,
+              "beerPct": 40,
+              "winePct": 40,
+              "cocktailPct": 20
+            }
+          },
+          {
+            "key": "cocktail-180",
+            "label": "Cocktail party · 180 guests",
+            "values": {
+              "guests": 180,
+              "seatsPerTable": 6,
+              "tablesBufferPct": 15,
+              "drinkersPct": 85,
+              "drinksPerGuest": 5,
+              "beerPct": 30,
+              "winePct": 30,
+              "cocktailPct": 40
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "guests",
+            "label": "Guests",
+            "type": "number",
+            "default": 110,
+            "min": 1,
+            "max": 1000,
+            "step": 1
+          },
+          {
+            "key": "seatsPerTable",
+            "label": "Seats per table",
+            "type": "number",
+            "default": 8,
+            "min": 2,
+            "max": 20,
+            "step": 1
+          },
+          {
+            "key": "tablesBufferPct",
+            "label": "Table buffer",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 30,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "drinkersPct",
+            "label": "Guests who drink",
+            "type": "range",
+            "default": 75,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "drinksPerGuest",
+            "label": "Drinks per drinking guest",
+            "type": "range",
+            "default": 4.5,
+            "min": 1,
+            "max": 8,
+            "step": 0.5
+          },
+          {
+            "key": "beerPct",
+            "label": "Beer share",
+            "type": "range",
+            "default": 45,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "winePct",
+            "label": "Wine share",
+            "type": "range",
+            "default": 35,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "cocktailPct",
+            "label": "Cocktail share",
+            "type": "range",
+            "default": 20,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var guests=Math.max(1,Math.round(Number(v.guests)));var seats=Math.max(1,Math.round(Number(v.seatsPerTable)));var bufferPct=Math.max(0,Number(v.tablesBufferPct));var drinkersPct=Math.max(0,Number(v.drinkersPct));var drinksPer=Math.max(0,Number(v.drinksPerGuest));var beerPct=Math.max(0,Number(v.beerPct));var winePct=Math.max(0,Number(v.winePct));var cocktailPct=Math.max(0,Number(v.cocktailPct));var baseTables=Math.ceil(guests/seats);var totalTables=Math.ceil(baseTables*(1+bufferPct/100));var extraTables=Math.max(0,totalTables-baseTables);var drinkers=guests*drinkersPct/100;var totalDrinks=drinkers*drinksPer;var sumPct=beerPct+winePct+cocktailPct;var beerShare=sumPct>0?beerPct/sumPct:0.45;var wineShare=sumPct>0?winePct/sumPct:0.35;var cocktailShare=sumPct>0?cocktailPct/sumPct:0.20;var beerDrinks=totalDrinks*beerShare;var wineDrinks=totalDrinks*wineShare;var cocktailDrinks=totalDrinks*cocktailShare;var beerBottles=Math.ceil(beerDrinks);var wineBottles=Math.ceil(wineDrinks/5);var liquorBottles=Math.ceil(cocktailDrinks/16);var iceLbs=Math.ceil(totalDrinks*0.75);return {tablesNeeded:totalTables,totalDrinks:totalDrinks,beerBottles:beerBottles,wineBottles:wineBottles,extraTables:extraTables,baseTables:baseTables,drinkers:drinkers,beerDrinks:beerDrinks,wineDrinks:wineDrinks,cocktailDrinks:cocktailDrinks,liquorBottles:liquorBottles,iceLbs:iceLbs};",
+        "results": [
+          {
+            "key": "tablesNeeded",
+            "label": "Tables needed",
+            "format": "integer",
+            "sub": "Guest tables plus table buffer"
+          },
+          {
+            "key": "totalDrinks",
+            "label": "Total drinks",
+            "format": "number",
+            "digits": 1,
+            "sub": "Drinking guests × drinks per guest"
+          },
+          {
+            "key": "beerBottles",
+            "label": "Beer bottles",
+            "format": "integer",
+            "sub": "Rounded up to whole bottles"
+          },
+          {
+            "key": "wineBottles",
+            "label": "Wine bottles",
+            "format": "integer",
+            "sub": "Five glasses per 750 ml bottle"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "baseTables",
+            "label": "Guest tables before buffer",
+            "format": "integer"
+          },
+          {
+            "key": "extraTables",
+            "label": "Extra buffer tables",
+            "format": "integer"
+          },
+          {
+            "key": "drinkers",
+            "label": "Drinking guests",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "liquorBottles",
+            "label": "Liquor bottles (16 drinks each)",
+            "format": "integer"
+          },
+          {
+            "key": "iceLbs",
+            "label": "Ice (lb)",
+            "format": "integer"
+          },
+          {
+            "key": "cocktailDrinks",
+            "label": "Cocktail drinks",
+            "format": "number",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.drinksPerGuest < 3",
+            "level": "info",
+            "text": "Under three drinks per guest suits a brunch or a short reception. For an evening bar with dancing, expect four to five."
+          },
+          {
+            "when": "v.beerPct + v.winePct + v.cocktailPct !== 100",
+            "level": "info",
+            "text": "The drink mix does not add to 100%. The calculator normalizes the shares, but a clean 100% split is easier for the caterer to order."
+          },
+          {
+            "when": "m.extraTables > 0",
+            "level": "ok",
+            "text": "Spare tables are included. Confirm with the venue whether extra tables are billed even when unused."
+          },
+          {
+            "when": "m.iceLbs > 0",
+            "level": "ok",
+            "text": "Ice is planned at 0.75 lb per drink. For a hot outdoor reception, round up and confirm freezer space with the venue."
+          }
+        ],
+        "copy": {
+          "title": "AISLEBUDGET — TABLES AND BAR PLAN",
+          "lines": [
+            "Guests: {guests} · seats per table: {seatsPerTable} · buffer: {tablesBufferPct}%",
+            "Tables: {tablesNeeded} ({baseTables} base + {extraTables} buffer) · drinking guests: {drinkers}",
+            "Drinks: {totalDrinks} total · beer {beerBottles} bottles · wine {wineBottles} bottles · liquor {liquorBottles} bottles",
+            "Ice: {iceLbs} lb · drink mix: {beerPct}% beer / {winePct}% wine / {cocktailPct}% cocktails"
+          ],
+          "footer": "Confirm table sizes, bar hours and ice supply with the venue before ordering. Adjust the drink mix to the actual menu."
+        }
+      }
+    },
+    {
+      "slug": "day-of-timeline-builder",
+      "name": "Wedding Day-Of Reverse Timeline Builder",
+      "navLabel": "Day-Of Timeline Builder",
+      "navHint": "Photos, dinner and send-off",
+      "cardTitle": "Wedding Day-Of Reverse Timeline Builder",
+      "cardDescription": "Set the ceremony time and durations, then see photo start, cocktail hour, dinner, speeches, cake, first dance and send-off times.",
+      "cardCta": "Build the timeline",
+      "icon": "clock",
+      "seoTitle": "Wedding Day-Of Reverse Timeline Builder (Free) | AisleBudget",
+      "seoDescription": "Free wedding day timeline calculator: choose ceremony time and durations for photos, cocktails, dinner, speeches, cake and first dance to get a reverse timeline with photo start and send-off times.",
+      "eyebrow": "Free day-of timeline tool",
+      "heroTitle": "Wedding Day-Of Reverse Timeline Builder",
+      "heroLead": "Start from the ceremony time and see whether photos, dinner, speeches and send-off actually fit.",
+      "metaPills": [
+        "No sign-up",
+        "Reverse timeline",
+        "Works on mobile"
+      ],
+      "intro": "Most wedding timelines are built forward from the ceremony and run late by dinner. This builder works backwards for the photo start and forward through the reception, so every time is tied to the ceremony start. Change one duration and every later time updates, which makes it easy to test a shorter cocktail hour or a longer photo session before sharing the timeline with vendors.",
+      "formulaTitle": "How the reverse day-of timeline is calculated",
+      "formulaLead": "The ceremony is the anchor. Photo start is calculated backwards; cocktail hour, dinner, speeches, cake, first dance and send-off are calculated forwards.",
+      "formulas": [
+        {
+          "label": "Photo start",
+          "code": "Ceremony time − First look − Portraits − 20 minute arrival buffer",
+          "note": "The 20-minute buffer covers guest arrival and a few minutes of margin."
+        },
+        {
+          "label": "Ceremony end",
+          "code": "Ceremony time + Ceremony duration",
+          "note": "Use the officiant's realistic duration, not the shortest version."
+        },
+        {
+          "label": "Dinner start",
+          "code": "Ceremony end + Cocktail hour duration",
+          "note": "If the venue flips the room, add that flip time to the cocktail hour."
+        },
+        {
+          "label": "Send-off",
+          "code": "Dinner + Speeches + Cake + First dance + Send-off buffer",
+          "note": "Each block is added to the previous end time, so delays stay visible."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Ceremony start",
+            "Chosen anchor time",
+            "4:30 PM"
+          ],
+          [
+            "Photo start",
+            "4:30 PM − 30 first look − 45 portraits − 20 buffer",
+            "2:55 PM"
+          ],
+          [
+            "Ceremony end",
+            "4:30 PM + 30 minutes",
+            "5:00 PM"
+          ],
+          [
+            "Dinner start",
+            "5:00 PM + 60 minute cocktail hour",
+            "6:00 PM"
+          ],
+          [
+            "Dinner end",
+            "6:00 PM + 75 minutes",
+            "7:15 PM"
+          ],
+          [
+            "Speeches and cake",
+            "7:15 PM + 25 + 15 minutes",
+            "7:55 PM"
+          ],
+          [
+            "First dance",
+            "7:55 PM + 10 minutes",
+            "8:05 PM"
+          ],
+          [
+            "Send-off",
+            "8:05 PM + 15 minute buffer",
+            "8:20 PM"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a day-of timeline that vendors can follow",
+      "steps": [
+        "Set the ceremony start time from the venue contract. That time is the anchor and rarely moves.",
+        "Choose whether you want a first look. If yes, add the first-look minutes; if no, set it to zero and check that the photo start still leaves enough time.",
+        "Enter portrait, ceremony, cocktail, dinner, speech, cake and first dance durations. Use realistic times from your vendors, not the shortest possible version.",
+        "Read the photo start and check that hair, makeup and travel fit before it. If photo start is earlier than your morning plan allows, shorten portraits or start prep earlier.",
+        "Check the send-off time against the venue's curfew and the photographer's coverage hours.",
+        "Share the final timeline with the venue, caterer, photographer and officiant, and note who owns each block."
+      ],
+      "notes": [
+        {
+          "heading": "Why the photo start is calculated backwards",
+          "body": "The ceremony cannot move, but the photo session can. Building the photo start backwards from the ceremony makes the hidden cost of a long portrait session visible: a 45-minute portrait session plus a 30-minute first look plus the 20-minute buffer pushes the start of photos more than an hour and a half before the ceremony. If that clashes with hair and makeup, shorten the session or add a second photographer."
+        },
+        {
+          "heading": "Add the room flip to the cocktail hour",
+          "body": "A venue that hosts the ceremony and the reception in the same room needs time to flip the space. The flip usually happens during the cocktail hour, which means the cocktail hour is not free time for guests. If the flip takes 45 minutes, either extend the cocktail hour to cover it or plan the ceremony in a separate space."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "When should wedding photos start?",
+          "a": "Work backwards from the ceremony: subtract the first-look time, the portrait session and a 20-minute arrival buffer. For a 4:30 PM ceremony with a 30-minute first look and 45-minute portraits, photos begin at 2:55 PM."
+        },
+        {
+          "q": "Should we do a first look?",
+          "a": "A first look moves couple portraits before the ceremony, which frees time after the ceremony for guests and family photos. It also reduces the chance of a late dinner. The trade-off is a longer photo block before the ceremony, so check the morning schedule."
+        },
+        {
+          "q": "How long should cocktail hour be?",
+          "a": "Forty-five to sixty minutes is common. If the venue flips the room, add the flip time. If photos after the ceremony are planned, the cocktail hour may need to be longer so guests are not waiting at an empty reception room."
+        }
+      ],
+      "calc": {
+        "title": "Wedding Day-Of Reverse Timeline Builder",
+        "subtitle": "Ceremony time and durations to photo start, dinner, send-off and coverage hours.",
+        "kicker": "Day-of timeline",
+        "note": "Times are based on the ceremony anchor and the durations entered. Confirm vendor hours and venue curfew.",
+        "presets": [
+          {
+            "key": "evening-430",
+            "label": "Evening · 4:30 PM ceremony",
+            "values": {
+              "ceremonyTime": "990",
+              "firstLookMinutes": 30,
+              "portraitMinutes": 45,
+              "ceremonyMinutes": 30,
+              "cocktailMinutes": 60,
+              "dinnerMinutes": 75,
+              "speechesMinutes": 25,
+              "cakeMinutes": 15,
+              "firstDanceMinutes": 10,
+              "sendOffBufferMinutes": 15
+            }
+          },
+          {
+            "key": "afternoon-200",
+            "label": "Afternoon · 2:00 PM ceremony",
+            "values": {
+              "ceremonyTime": "840",
+              "firstLookMinutes": 0,
+              "portraitMinutes": 45,
+              "ceremonyMinutes": 25,
+              "cocktailMinutes": 60,
+              "dinnerMinutes": 60,
+              "speechesMinutes": 20,
+              "cakeMinutes": 10,
+              "firstDanceMinutes": 10,
+              "sendOffBufferMinutes": 15
+            }
+          },
+          {
+            "key": "lunch-1130",
+            "label": "Lunch · 11:30 AM ceremony",
+            "values": {
+              "ceremonyTime": "690",
+              "firstLookMinutes": 30,
+              "portraitMinutes": 30,
+              "ceremonyMinutes": 20,
+              "cocktailMinutes": 45,
+              "dinnerMinutes": 60,
+              "speechesMinutes": 15,
+              "cakeMinutes": 10,
+              "firstDanceMinutes": 8,
+              "sendOffBufferMinutes": 10
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "ceremonyTime",
+            "label": "Ceremony start",
+            "type": "select",
+            "default": "990",
+            "options": [
+              {
+                "value": "660",
+                "label": "11:00 AM"
+              },
+              {
+                "value": "690",
+                "label": "11:30 AM"
+              },
+              {
+                "value": "840",
+                "label": "2:00 PM"
+              },
+              {
+                "value": "900",
+                "label": "3:00 PM"
+              },
+              {
+                "value": "960",
+                "label": "4:00 PM"
+              },
+              {
+                "value": "990",
+                "label": "4:30 PM"
+              },
+              {
+                "value": "1020",
+                "label": "5:00 PM"
+              }
+            ]
+          },
+          {
+            "key": "firstLookMinutes",
+            "label": "First look",
+            "type": "number",
+            "default": 30,
+            "min": 0,
+            "max": 90,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "portraitMinutes",
+            "label": "Portrait session",
+            "type": "number",
+            "default": 45,
+            "min": 15,
+            "max": 120,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "ceremonyMinutes",
+            "label": "Ceremony duration",
+            "type": "number",
+            "default": 30,
+            "min": 10,
+            "max": 90,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "cocktailMinutes",
+            "label": "Cocktail hour",
+            "type": "number",
+            "default": 60,
+            "min": 0,
+            "max": 150,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "dinnerMinutes",
+            "label": "Dinner service",
+            "type": "number",
+            "default": 75,
+            "min": 30,
+            "max": 150,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "speechesMinutes",
+            "label": "Speeches",
+            "type": "number",
+            "default": 25,
+            "min": 0,
+            "max": 90,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "cakeMinutes",
+            "label": "Cake cutting",
+            "type": "number",
+            "default": 15,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "firstDanceMinutes",
+            "label": "First dance",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "max": 40,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "sendOffBufferMinutes",
+            "label": "Send-off buffer",
+            "type": "number",
+            "default": 15,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "min"
+          }
+        ],
+        "compute": "function fmt(m){var total=((Math.round(m)%1440)+1440)%1440;var h=Math.floor(total/60);var mm=total%60;var suffix=h>=12?'PM':'AM';var h12=h%12;if(h12===0){h12=12;}return h12+':'+(mm<10?'0':'')+mm+' '+suffix;}var start=Number(v.ceremonyTime);var firstLook=Math.max(0,Number(v.firstLookMinutes));var portraits=Math.max(0,Number(v.portraitMinutes));var ceremony=Math.max(0,Number(v.ceremonyMinutes));var cocktail=Math.max(0,Number(v.cocktailMinutes));var dinner=Math.max(0,Number(v.dinnerMinutes));var speeches=Math.max(0,Number(v.speechesMinutes));var cake=Math.max(0,Number(v.cakeMinutes));var firstDance=Math.max(0,Number(v.firstDanceMinutes));var sendOffBuffer=Math.max(0,Number(v.sendOffBufferMinutes));var photoStart=start-firstLook-portraits-20;var ceremonyEnd=start+ceremony;var cocktailEnd=ceremonyEnd+cocktail;var dinnerEnd=cocktailEnd+dinner;var speechesEnd=dinnerEnd+speeches;var cakeEnd=speechesEnd+cake;var firstDanceEnd=cakeEnd+firstDance;var sendOff=firstDanceEnd+sendOffBuffer;var eventHours=(sendOff-photoStart)/60;return {photoStartText:fmt(photoStart),dinnerStartText:fmt(cocktailEnd),sendOffText:fmt(sendOff),eventHours:eventHours,ceremonyStartText:fmt(start),ceremonyEndText:fmt(ceremonyEnd),cocktailEndText:fmt(cocktailEnd),speechesEndText:fmt(speechesEnd),cakeEndText:fmt(cakeEnd),firstDanceEndText:fmt(firstDanceEnd)};",
+        "results": [
+          {
+            "key": "photoStartText",
+            "label": "Photo start",
+            "format": "text",
+            "sub": "Ceremony minus first look, portraits and 20 min buffer"
+          },
+          {
+            "key": "dinnerStartText",
+            "label": "Dinner service starts",
+            "format": "text",
+            "sub": "Ceremony end plus cocktail hour"
+          },
+          {
+            "key": "sendOffText",
+            "label": "Send-off",
+            "format": "text",
+            "sub": "After dinner, speeches, cake, first dance and buffer"
+          },
+          {
+            "key": "eventHours",
+            "label": "Photo-to-send-off hours",
+            "format": "number",
+            "digits": 1,
+            "sub": "Total covered span from photo start"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "ceremonyStartText",
+            "label": "Ceremony start",
+            "format": "text"
+          },
+          {
+            "key": "ceremonyEndText",
+            "label": "Ceremony end",
+            "format": "text"
+          },
+          {
+            "key": "cocktailEndText",
+            "label": "Cocktail hour end",
+            "format": "text"
+          },
+          {
+            "key": "speechesEndText",
+            "label": "Speeches end",
+            "format": "text"
+          },
+          {
+            "key": "cakeEndText",
+            "label": "Cake end",
+            "format": "text"
+          },
+          {
+            "key": "firstDanceEndText",
+            "label": "First dance end",
+            "format": "text"
+          }
+        ],
+        "tips": [
+          {
+            "when": "v.firstLookMinutes === 0 && v.portraitMinutes > 60",
+            "level": "info",
+            "text": "No first look and a long portrait session pushes photo start early. Check that hair, makeup and travel fit before photos begin."
+          },
+          {
+            "when": "m.eventHours > 7",
+            "level": "warn",
+            "text": "More than seven hours from photo start to send-off is a long day. Confirm photographer coverage and vendor hours for the full span."
+          },
+          {
+            "when": "v.sendOffBufferMinutes < 10",
+            "level": "info",
+            "text": "A send-off buffer under ten minutes leaves little room for late speeches or a photo session that runs over."
+          },
+          {
+            "when": "m.eventHours > 0",
+            "level": "ok",
+            "text": "Share the final times with the venue, caterer, photographer and officiant and note who owns each block."
+          }
+        ],
+        "copy": {
+          "title": "AISLEBUDGET — REVERSE DAY-OF TIMELINE",
+          "lines": [
+            "Ceremony: {ceremonyStartText} to {ceremonyEndText} · cocktail hour ends: {cocktailEndText} · dinner starts: {dinnerStartText}",
+            "Speeches end: {speechesEndText} · cake end: {cakeEndText} · first dance end: {firstDanceEndText}",
+            "Photo start: {photoStartText} · send-off: {sendOffText} · covered span: {eventHours} hours"
+          ],
+          "footer": "Confirm vendor hours, venue curfew and room flip time. Update the timeline if any duration changes."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "wedding budget calculator by category",
+    "wedding budget percentage breakdown",
+    "wedding guest count estimator",
+    "wedding catering cost per head",
+    "wedding bar drink calculator",
+    "reception table seating calculator",
+    "wedding day timeline template",
+    "wedding budget spreadsheet template",
+    "rsvp headcount wedding",
+    "wedding reception bar quantities",
+    "wedding timeline reverse planner",
+    "wedding budget 28000 breakdown",
+    "wedding guest list meal count",
+    "wedding seating chart table count",
+    "wedding day schedule template"
+  ],
+  "guides": [
+    "wedding-budget-percentages-guide",
+    "wedding-seating-bar-timeline-plan"
+  ]
+}
